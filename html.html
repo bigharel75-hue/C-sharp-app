@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>chesssss!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!</title>
+        <style>
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 100vh;
+                margin: 0;
+                background-color: #f0f0f0;
+            }
+            .board
+            {
+                display: flex;
+                flex-wrap: wrap; /* מאפשר לכפתורים לרדת שורה */
+                gap: 00px;       /* הרווח בין הכפתורים */
+                justify-content: center; /* מרכז את הכפתורים במסך */
+                align-items: center;
+                margin: 0;
+                padding: 0px;
+width: calc(69.2px * 8);
+            }
+            .brown_btn
+            {
+                width: 69.2px;    /* רוחב קבוע לכל הכפתורים */
+                height: 69.2px;    /* גובה קבוע לכל הכפתורים */
+                font-size: 36px;
+                cursor: pointer;
+                background-color: rgb(253, 221, 161);
+                color: rgb(253, 221, 161);
+                border: none;
+                border-radius: 0px;
+                transition: background 0.0s;
+position: relative;
+color: black;
+            }
+            .white_btn
+            {
+                width: 69.2px;    /* רוחב קבוע לכל הכפתורים */
+                height: 69.2px;    /* גובה קבוע לכל הכפתורים */
+                font-size: 36px;
+                cursor: pointer;
+                background-color: #744f01;
+                color: #744f01;
+                border: none;
+                border-radius: 0px;
+                transition: background 0.0s;
+position: relative;
+color: black;
+            }
+.circle
+{
+position: absolute;
+width: 25px;
+height: 25px;
+border: none;
+border-radius: 50%;
+background-color: green;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+
+}
+        </style>
+    </head>
+    <body>
+        <div class="board">
+            <button class="brown_btn">BR</button>
+            <button class="white_btn">BN</button>
+            <button class="brown_btn">BB</button>
+            <button class="white_btn">BQ</button>
+            <button class="brown_btn">BK</button>
+            <button class="white_btn">BB</button>
+            <button class="brown_btn">BN</button>
+            <button class="white_btn">BR</button>
+           
+            <button class="white_btn">Bp</button>
+            <button class="brown_btn">Bp</button>
+            <button class="white_btn">Bp</button>
+            <button class="brown_btn">Bp</button>
+            <button class="white_btn">Bp</button>
+            <button class="brown_btn">Bp</button>
+            <button class="white_btn">Bp</button>
+            <button class="brown_btn">Bp</button>
+           
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+           
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn">w</button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+           
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+           
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+            <button class="white_btn"></button>
+            <button class="brown_btn"></button>
+           
+            <button class="brown_btn">Wp</button>
+            <button class="white_btn">Wp</button>
+            <button class="brown_btn">Wp</button>
+            <button class="white_btn">Wp</button>
+            <button class="brown_btn">Wp</button>
+            <button class="white_btn">Wp</button>
+            <button class="brown_btn">Wp</button>
+            <button class="white_btn">Wp</button>
+           
+            <button class="white_btn">WR</button>
+            <button class="brown_btn">WN</button>
+            <button class="white_btn">WB</button>
+            <button class="brown_btn">WQ</button>
+            <button class="white_btn">WK</button>
+            <button class="brown_btn">WB</button>
+            <button class="white_btn">WN</button>
+            <button class="brown_btn">WR</button>
+           
+           
+        </div>
+<script>
+//console.log("Hello World");
+function removeCircles()
+{
+    const activeCircles = document.querySelectorAll('.circle');
+    activeCircles.forEach(oldCircle => oldCircle.remove());
+    removeAll
+}
+function showCircleOn(buttonId, pieceButton)
+{
+    let button = document.getElementById(buttonId);
+    if (button === null || button.textContent !== '') return false;
+    const circle = document.createElement('span');
+    circle.classList.add('circle');
+    if (button.textContent === '')
+        button.appendChild(circle);
+        circleButton.addEventListener('click', cButtonClicked(button, pieceButton));
+    return true;
+    
+}
+function showRook(button)
+{
+    //removeCircles();
+    for (let j = 0; j < 4; j++)
+    {
+        for(let i = Number((j < 2)?(button.id[1]):(button.id.charCodeAt(0)))+((j % 2)?-1:1); (i <= 8 && j == 0) || (i >= 1 && j == 1) || (i <= 72 && j == 2) || (i >= 65 && j == 3); i+=((j % 2)?-1:1))
+        {
+            const circle = document.createElement('span');
+            circle.classList.add('circle');
+            currentButton = document.getElementById((j < 2)?(button.id[0] + i):((String.fromCharCode(i) + "" + button.id[1])));
+            if (currentButton.textContent === '')
+                currentButton.appendChild(circle);
+            else
+                break;
+        }
+    }
+}
+function showNight(button)
+{
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) + 1) + "" +(Number(button.id[1]) + 2));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) + 1) + "" +(Number(button.id[1]) - 2));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) - 1) + "" +(Number(button.id[1]) + 2));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) - 1) + "" +(Number(button.id[1]) - 2));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) + 2) + "" +(Number(button.id[1]) + 1));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) + 2) + "" +(Number(button.id[1]) - 1));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) - 2) + "" +(Number(button.id[1]) + 1));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) - 2) + "" +(Number(button.id[1]) - 1));
+    
+}
+function showBishop(button)
+{
+    for (let j = 0; j < 4; j++)
+    {
+        for (let i = 1; i < 8; i++)
+        {
+            if (!showCircleOn(String.fromCharCode(button.id.charCodeAt(0) + ((j % 2)?i:-i)) + "" +(Number(button.id[1]) + ((j > 1)?i:-i))))
+            {
+                break;
+            }
+        }
+    }
+}
+function showQueen(button)
+{
+    showBishop(button);
+    showRook(button);
+}
+function showKing(button)
+{
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) + 1) + "" +(Number(button.id[1])));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) - 1) + "" +(Number(button.id[1])));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0)) + "" +(Number(button.id[1]) + 1));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0)) + "" +(Number(button.id[1]) - 1));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) + 1) + "" +(Number(button.id[1]) + 1));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) + 1) + "" +(Number(button.id[1]) - 1));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) - 1) + "" +(Number(button.id[1]) + 1));
+    showCircleOn(String.fromCharCode(button.id.charCodeAt(0) - 1) + "" +(Number(button.id[1]) - 1));
+}
+function showPawn(button)
+{
+    showCircleOn(button.id[0] + "" + (Number(button.id[1])+1))
+    showCircleOn(button.id[0] + "" + (Number(button.id[1])+2))
+}
+function cButtonClicked(button)
+{
+
+}
+function NbuttonClicked(button, player)
+{
+    removeCircles();
+    if (button.contains('circle'));
+    {
+
+    }
+    elif ((button.textContent.length === 2 && button.textContent[0] === player) || 1 === 1)
+    {
+        switch (button.textContent[1])
+        {
+            case 'R':
+                showRook(button);
+                break;
+            case 'N':
+                showNight(button);
+                break;
+            case 'B':
+                showBishop(button);
+                break;
+            case 'Q':
+                showQueen(button);
+                break;
+            case 'K':
+                showKing(button);
+                break;
+            case 'p':
+                showPawn(button);
+                break;                
+        }            
+    }
+}
+globalThis.buttons
+{
+
+}
+let player = 'W';
+const buttons = document.querySelectorAll('.board button');
+buttons.forEach((button, index) => {
+    const currentPiece = button.textContent;
+    const buttonID = [index % 8, (index - (index % 8)) / 8];
+    button.id = String.fromCharCode(buttonID[0]+65) + "" + (8-buttonID[1]);
+    button.addEventListener('click', () => /*NbuttonClicked(button, player)*/showRook(button))
+})
+</script>
+    </body>
+</html>

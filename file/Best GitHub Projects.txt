@@ -1,0 +1,8 @@
+Cool GitHub projects:
+https://github.com/gabrielecirulli/2048
+https://github.com/mame/quine-relay
+https://github.com/lutzroeder/digger
+https://github.com/adityaravishankar/command-and-conquer
+https://github.com/Magshimim-CEC/machshilim
+https://github.com/TTimo/doom3.gpl
+https://github.com/jrgdiz/snake
