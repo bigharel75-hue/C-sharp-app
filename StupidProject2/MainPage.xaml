@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="StupidProject2.MainPage"
+             Shell.NavBarIsVisible="False">
+
+    <ContentPage.Resources>
+        <Style TargetType="Button">
+            <Setter Property="FontSize" Value="35" />
+            <Setter Property="WidthRequest" Value="90" />
+            <Setter Property="HeightRequest" Value="90" />
+            <Setter Property="Text" Value="" />
+            <Setter Property="BackgroundColor" Value="#751a34f0" />
+        </Style>
+    </ContentPage.Resources>
+    <ScrollView BackgroundColor="white">
+        <VerticalStackLayout Padding="20" Spacing="10" VerticalOptions="End">
+            <HorizontalStackLayout>
+                <Label 
+                    x:Name="Qdisplay"
+                    Text="0"
+                    FontSize="50"
+                    HorizontalTextAlignment="Start" 
+                    TextColor="#861A33F0" />
+            </HorizontalStackLayout>
+
+            <Grid ColumnDefinitions="90,90,90,90"
+                  RowDefinitions="90,90,90,90"
+                  ColumnSpacing="5"
+                  RowSpacing="5"
+                  HorizontalOptions="Center">
+                <Button 
+                    x:Name="num7" 
+                    Grid.Row="0" 
+                    Grid.Column="0" 
+                    Text="7" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="num8" 
+                    Grid.Row="0" 
+                    Grid.Column="1" 
+                    Text="8" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="num9" 
+                    Grid.Row="0" 
+                    Grid.Column="2" 
+                    Text="9" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="sub" 
+                    Grid.Row="0" 
+                    Grid.Column="3" 
+                    Text="-" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="num4" 
+                    Grid.Row="1" 
+                    Grid.Column="0" 
+                    Text="4" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="num5" 
+                    Grid.Row="1" 
+                    Grid.Column="1" 
+                    Text="5" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="num6" 
+                    Grid.Row="1" 
+                    Grid.Column="2" 
+                    Text="6" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="add" 
+                    Grid.Row="1" 
+                    Grid.Column="3" 
+                    Text="+" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="num1" 
+                    Grid.Row="2" 
+                    Grid.Column="0" 
+                    Text="1" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="num2" 
+                    Grid.Row="2" 
+                    Grid.Column="1" 
+                    Text="2" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="num3" 
+                    Grid.Row="2" 
+                    Grid.Column="2" 
+                    Text="3" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="mul" 
+                    Grid.Row="2" 
+                    Grid.Column="3" 
+                    Text="x" 
+                    Clicked="OnButtonClicked" />
+                <Button 
+                    x:Name="confirmButton" 
+                    Grid.Row="3" 
+                    Grid.Column="0" 
+                    Text="=" 
+                    Clicked="OnButtonClicked"
+                    BackgroundColor="DarkGreen" />
+                <Button 
+                    x:Name="num0" 
+                    Grid.Row="3" 
+                    Grid.Column="1" 
+                    Text="0" 
+                    Clicked="OnButtonClicked" />
+                <Button
+                     x:Name="deleatButton" 
+                     Grid.Row="3" 
+                     Grid.Column="2" 
+                     Text="⌫" 
+                     Clicked="OnButtonClicked"
+                     BackgroundColor="Coral" />
+                <Button 
+                    x:Name="div" 
+                    Grid.Row="3" 
+                    Grid.Column="3" 
+                    Text="/" 
+                    Clicked="OnButtonClicked" />
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
